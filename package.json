@@ -19,6 +19,6 @@
   },
   "devDependencies": {
     "@willbooster/wb": "24.6.0",
-    "lefthook": "2.3.2"
+    "lefthook": "2.3.3"
   }
 }
